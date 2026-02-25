@@ -1,0 +1,18 @@
+STEP 27 PATCH NOTES
+
+CopyTrade Enhancements Added (UI + structure):
+
+Fields expected in copy-trade model:
+- default_copy_amount_sol
+- max_position_sol
+- is_paused
+
+Behaviour:
+- If mirrored wallet buys more than user balance -> bot uses default_copy_amount_sol
+- If resulting position exceeds max_position_sol -> trade skipped
+
+UI Buttons:
+▶️ Pause
+⏸ Resume
+🗑 Delete
+⚙ Limits
